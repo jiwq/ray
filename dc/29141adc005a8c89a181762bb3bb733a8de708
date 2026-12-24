@@ -1,0 +1,30 @@
+python/ray/dashboard/agent.py
+  h_8217be1d18a98e 8,117-123,355
+python/ray/dashboard/consts.py
+  h_8217be1d18a98e 53-57
+python/ray/dashboard/modules/job/common.py
+  h_8217be1d18a98e 5,16,293,301-302,306,372-380
+python/ray/dashboard/modules/job/job_agent.py
+  h_8217be1d18a98e 163,204
+python/ray/dashboard/modules/job/job_log_storage_client.py
+  h_8217be1d18a98e 2-3,6,20-26,28,33-40,57-69
+python/ray/dashboard/modules/job/job_manager.py
+  h_8217be1d18a98e 9,14,78,82,84-87,89,101,105-106,113-124,582,656-661,707,709
+python/ray/dashboard/modules/job/tests/test_job_blocking_io.py
+  h_8217be1d18a98e 1-190
+python/ray/dashboard/modules/job/tests/test_job_manager.py
+  h_8217be1d18a98e 10,582-585,771,779,788,821,838-840,858,869,885,898,960,977,990,1354-1357,1366,1435-1438,1463,1488-1491,1502-1505,1554,1720,1727-1744
+python/ray/dashboard/modules/job/tests/test_job_manager_standalone.py
+  h_8217be1d18a98e 74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "dc29141adc005a8c89a181762bb3bb733a8de708",
+  "prompts": {},
+  "humans": {
+    "h_8217be1d18a98e": {
+      "author": "jiwanqiang <jiwanqiang@jd.com>"
+    }
+  }
+}
