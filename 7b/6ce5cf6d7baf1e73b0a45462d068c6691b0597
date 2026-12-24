@@ -1,0 +1,28 @@
+src/ray/raylet/fake_worker_pool.h
+  h_8217be1d18a98e 73-75
+src/ray/raylet/node_manager.cc
+  h_8217be1d18a98e 612-618
+src/ray/raylet/scheduling/tests/cluster_lease_manager_test.cc
+  h_8217be1d18a98e 142-144
+src/ray/raylet/scheduling/tests/local_lease_manager_test.cc
+  h_8217be1d18a98e 144-146
+src/ray/raylet/tests/worker_pool_test.cc
+  h_8217be1d18a98e 890,2126,2141,2149-2169,2179,2227,2772
+src/ray/raylet/worker_pool.cc
+  h_8217be1d18a98e 1313-1315,1321-1325,1332,1358,1526
+src/ray/raylet/worker_pool.h
+  h_8217be1d18a98e 200-203,810-813
+src/ray/raylet/worker_pool_interface.h
+  h_8217be1d18a98e 192-193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7b6ce5cf6d7baf1e73b0a45462d068c6691b0597",
+  "prompts": {},
+  "humans": {
+    "h_8217be1d18a98e": {
+      "author": "jiwanqiang <jiwanqiang@jd.com>"
+    }
+  }
+}
