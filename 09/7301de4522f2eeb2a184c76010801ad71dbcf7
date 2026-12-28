@@ -1,0 +1,47 @@
+src/ray/raylet/tests/worker_pool_test.cc
+  h_8217be1d18a98e 899,2135,2150,2158-2178,2235,2283,2828
+  s_2a14789d2fa565::t_cdaa2c810d34f3 147-148,161-168,513,2179-2217
+  s_2a14789d2fa565::t_601c7091a53a0d 2218-2225
+src/ray/raylet/scheduling/tests/local_lease_manager_test.cc
+  h_8217be1d18a98e 145-146
+  s_2a14789d2fa565::t_96021d2fa41997 144,148
+src/ray/raylet/worker_pool.h
+  h_8217be1d18a98e 200,203-204,814-817
+  s_2a14789d2fa565::t_291026b0ae0f24 201-202,808-810
+src/ray/raylet/worker_pool.cc
+  h_8217be1d18a98e 1315-1316,1323-1325,1327,1366,1534
+  s_2a14789d2fa565::t_e2bcd90ed42be5 763,1314,1317,1320,1326,1334,1339-1341,1343-1347,1357
+src/ray/raylet/worker_pool_interface.h
+  h_8217be1d18a98e 193-194
+  s_2a14789d2fa565::t_eb212dbff6614b 191-192
+src/ray/raylet/node_manager.cc
+  h_8217be1d18a98e 616-617
+  s_2a14789d2fa565::t_d9fa747c43bfec 612-615
+src/ray/raylet/scheduling/tests/cluster_lease_manager_test.cc
+  h_8217be1d18a98e 143-144
+  s_2a14789d2fa565::t_df0dbcfcc12d0b 142,146
+src/ray/raylet/fake_worker_pool.h
+  h_8217be1d18a98e 74-75
+  s_2a14789d2fa565::t_84ca145e7e220c 73,77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "097301de4522f2eeb2a184c76010801ad71dbcf7",
+  "prompts": {},
+  "humans": {
+    "h_8217be1d18a98e": {
+      "author": "jiwanqiang <jiwanqiang@jd.com>"
+    }
+  },
+  "sessions": {
+    "s_2a14789d2fa565": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bc0d-778b-7341-9268-a0b1f607a5c6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "jiwanqiang <jiwanqiang@jd.com>"
+    }
+  }
+}
