@@ -1,0 +1,50 @@
+python/ray/dashboard/consts.py
+  h_8217be1d18a98e 53-57
+python/ray/dashboard/modules/job/job_log_storage_client.py
+  h_8217be1d18a98e 2-3,6,20-26,28,33-40,57-69
+python/ray/dashboard/modules/job/job_agent.py
+  h_8217be1d18a98e 163,204
+python/ray/dashboard/agent.py
+  s_fa22f45ca34493::t_656a432b16c290 9,271-277,286,349,353,356
+  h_8217be1d18a98e 8,118-124
+python/ray/dashboard/modules/job/job_manager.py
+  s_fa22f45ca34493::t_d19335313e8216 10,37,101-128,659
+  h_8217be1d18a98e 9,14,78,82,84-87,89,705,707
+  s_fa22f45ca34493::t_b86c12f02472f2 583-585
+python/ray/dashboard/modules/job/common.py
+  h_8217be1d18a98e 5,16,293,301-302,306,372-380
+python/ray/dashboard/tests/test_agent.py
+  s_fa22f45ca34493::t_29259b137459f7 1-13,15-21,23-41,43-52,54-64
+  s_fa22f45ca34493::t_20c86624844842 14,22,42,53
+python/ray/dashboard/modules/job/tests/test_job_manager.py
+  h_8217be1d18a98e 11,583-586,772,780,789,822,839-841,859,870,886,899,961,978,991,1355-1358,1367,1436-1439,1464,1489-1492,1503-1506,1555,1721,1728-1735,1748-1755
+  s_fa22f45ca34493::t_2c33df9209175c 3,1736-1747
+python/ray/dashboard/modules/job/tests/test_job_manager_standalone.py
+  h_8217be1d18a98e 74
+python/ray/dashboard/http_server_agent.py
+  s_fa22f45ca34493::t_1e77f3ec44afd4 150-156
+python/ray/dashboard/modules/job/tests/test_job_blocking_io.py
+  s_fa22f45ca34493::t_41d047e3a0c915 3,6,129-130,137-139,145-154,159,172-207
+  h_8217be1d18a98e 1-2,4-5,7-128,131-136,140-144,155-158,160-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "d4f8b8554b47b20d0ff3825100dedbaf7b722d86",
+  "prompts": {},
+  "humans": {
+    "h_8217be1d18a98e": {
+      "author": "jiwanqiang <jiwanqiang@jd.com>"
+    }
+  },
+  "sessions": {
+    "s_fa22f45ca34493": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c5f0-ed00-7d21-84ef-85a8ee829435",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}
